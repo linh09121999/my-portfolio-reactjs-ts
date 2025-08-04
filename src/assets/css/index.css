@@ -1,0 +1,177 @@
+:root,
+:host {
+    /* Màu sắc chủ đạo */
+    /* --primary: #0f9b0f;
+    --primary-light: #1db954;
+    --primary-dark: #0a6e0a;
+    --secondary: #000000;
+    --secondary-light: #333333;
+    --accent: #0f9b0f;
+    --dark: #121212;
+    --arrow-up: #feffc4; */
+
+    /* Hệ thống màu */
+    /* --bg-light: #f8f8f8;
+    --white: #FFFFFF;
+    --white-transparent: rgba(255, 255, 255, 0.9);
+    --text-dark: #121212;
+    --text-medium: #333333;
+    --text-light: #666666;
+    --border: #e0e0e0; */
+    --border: #e0e0e0;
+    --text-medium: #333333;
+
+    /* Hiệu ứng */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.16);
+    --shadow-water: 0 8px 25px rgba(15, 155, 15, 0.4), inset 5px 5px 12px rgba(255, 255, 255, 0.2), inset -3px -3px 8px rgba(0, 0, 0, 0.1);
+    --gradient-primary: linear-gradient(135deg, var(--color-black), var(--color-green-500));
+    --gradient-after: linear-gradient(135deg, var(--primary), var(--white));
+
+    --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --color-black: #000;
+    --color-white: #fff;
+
+    --color-green-500: #0f9b0f;
+    --color-green-50: rgb(0, 255, 0);
+
+    --color-yellow-100: #feffc4
+}
+
+.body-cv {
+    background-image: url("../image/bg4.jpg");
+}
+
+/* header */
+header {
+    background-image: url("../image/bg4.jpg");
+}
+
+.section-icon {
+    color: var(--color-green-500);
+    font-size: 1.6rem;
+    opacity: 0.8;
+}
+
+.container-action {
+    max-width: 1500px;
+    position: relative;
+    margin: 0 auto;
+}
+
+.contact-item {
+    gap: 8px;
+    font-size: 18px;
+    background: rgba(248, 248, 248, 0.7);
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: all 0.2s;
+}
+
+.contact-item:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-water);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.contact-item:hover .icon-contact {
+    color: #00ff00;
+}
+
+.icon-contact {
+    color: var(--color-green-500);
+    width: 18px;
+    text-align: center;
+}
+
+.bg-job {
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.4);
+}
+
+.bg-job:hover {
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.6);
+}
+
+.education-description {
+    color: var(--text-medium);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.react-multi-carousel-list {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    /* padding: 10px !important; */
+    width: 100% !important;
+}
+
+.react-multi-carousel-track {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    will-change: transform, transition;
+}
+
+.carousel-item {
+    background: transparent;
+    padding: 16px 30px 30px 30px;
+    border-radius: 8px;
+    box-shadow: none;
+    transition: all 0.3s;
+    margin-bottom: 30px;
+}
+
+.react-multi-carousel-dot-list {
+    position: absolute;
+    bottom: 24px !important;
+    display: flex;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    margin: auto;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    gap: 0.2rem
+}
+
+
+.react-multi-carousel-dot button {
+    /* transform: translateX(-50%); */
+    width: 16px !important;
+    height: 16px !important;
+    background: var(--gradient-primary) !important;
+    border: 3px solid var(--white) !important;
+    box-shadow: 0 0 0 3px rgba(15, 155, 15, 0.2) !important;
+    opacity: 0.4 !important;
+}
+
+.react-multi-carousel-dot--active button {
+    background: var(--gradient-primary) !important;
+    width: 56px !important;
+    border-radius: 8px !important;
+    transition: 0.3s;
+    opacity: 1 !important;
+}
+
+@media (max-width: 480px) {
+
+    .carousel-item {
+        padding: 16px 15px 15px 15px;
+    }
+
+    .react-multi-carousel-dot-list {
+        bottom: 12px !important;
+    }
+}
